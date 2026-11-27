@@ -1,0 +1,647 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		02DA4377B59234FE7FE82922 /* AppConstants.swift in Sources */ = {isa = PBXBuildFile; fileRef = CEF267F92B9DF5AD48FC52D2 /* AppConstants.swift */; };
+		84F1C9C1911AEA86328A463B /* AppCoordinator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4A05684815A86E95AD24C692 /* AppCoordinator.swift */; };
+		879D28773F1DD538EA76DDE5 /* PersistenceController.swift in Sources */ = {isa = PBXBuildFile; fileRef = DE181C3DCB42C7D5FC0A616B /* PersistenceController.swift */; };
+		2F9193B5CBB46F54FE188521 /* SampleData.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0E9A9E4DB999B71B7C9EDA3 /* SampleData.swift */; };
+		F85A151AA67F3B47685AA323 /* Gadget.swift in Sources */ = {isa = PBXBuildFile; fileRef = DAF44D023A877CF0A311C35D /* Gadget.swift */; };
+		24654AC43D49B9D9EE50CBB1 /* GadgetCategory.swift in Sources */ = {isa = PBXBuildFile; fileRef = EC49386264411C6E3E2D271F /* GadgetCategory.swift */; };
+		A54A317FA07DFCC10E656BB5 /* ServiceRecord.swift in Sources */ = {isa = PBXBuildFile; fileRef = 320E6AA534DC1D1CE415CDF9 /* ServiceRecord.swift */; };
+		B94A7CC1D5834C4DC1BA5EA8 /* User.swift in Sources */ = {isa = PBXBuildFile; fileRef = 384FF975BF15EA08DAA3030B /* User.swift */; };
+		E1C376B0881B7A623D2435BF /* WarrantyStatus.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1F0315D6EBDA7BBECF800E5 /* WarrantyStatus.swift */; };
+		742490311DECB4C6BEA8B6E5 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = EC8F560ECDE1B0F94C42DF13 /* Assets.xcassets */; };
+		A830FF28B1257889462F7F84 /* AuthenticationService.swift in Sources */ = {isa = PBXBuildFile; fileRef = F85E73860F3B571774AA3AF5 /* AuthenticationService.swift */; };
+		4374DC4C75CE00EE5533F5B4 /* BiometricService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 26DB167E540B3070E7D31904 /* BiometricService.swift */; };
+		339E0AF7F433E03F83C6723C /* GadgetService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 82C16974FB74DEB11742DC17 /* GadgetService.swift */; };
+		B8BD186B6EF22FA9D67C4AA0 /* NotificationService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7F3F5DE45FA3107A5CBC3A50 /* NotificationService.swift */; };
+		9EBA826F90EBC98A86E44306 /* DateExtensions.swift in Sources */ = {isa = PBXBuildFile; fileRef = 553BF257CF40F6BB8E1E4FEA /* DateExtensions.swift */; };
+		35FF7E90A4F414CD0B3E8E91 /* FormatHelper.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9F9EC5DAB592889FCCCC7113 /* FormatHelper.swift */; };
+		C08E67E8F271354D6220AB00 /* ValidationHelper.swift in Sources */ = {isa = PBXBuildFile; fileRef = FE7DB97C36DE5B3751C55A9C /* ValidationHelper.swift */; };
+		336E10981E8FCCA7E4A4029E /* BiometricLoginView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 844994452F468339709B9D42 /* BiometricLoginView.swift */; };
+		AE0611F9E3AB9AF31FA89022 /* LoginView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3474E8150B0691F7962661C6 /* LoginView.swift */; };
+		FDFF7FA39C2EF5EA4F95EE03 /* LoginViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 11BA348B22F865AD420B49DA /* LoginViewModel.swift */; };
+		01C48A6D44792BD1B03C68EF /* CustomTextField.swift in Sources */ = {isa = PBXBuildFile; fileRef = 08DBD87539723F3F94F09853 /* CustomTextField.swift */; };
+		04EA8AE156D6FA0F07A83DAC /* EmptyStateView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3657AAEC2CC8C2F7C9D5FBD3 /* EmptyStateView.swift */; };
+		5FE7866A3BD6684EB04630B5 /* PrimaryButton.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5D93864DAEE054B13C4AD27D /* PrimaryButton.swift */; };
+		2DD9758D4D5E8F59C7FA8258 /* StatusBadge.swift in Sources */ = {isa = PBXBuildFile; fileRef = 60B09D4A7910689E6B78B4BD /* StatusBadge.swift */; };
+		2F69AD0E5626219A8DEC9558 /* RecentGadgetCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6389FA84E7518BE814BECAC4 /* RecentGadgetCard.swift */; };
+		006A0CE05E0095855291F6A4 /* SummaryCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6A37AE7A12774B473EC21D8F /* SummaryCard.swift */; };
+		2DBAD7D0EA3F4DC41E621A67 /* DashboardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4E0544884E1B3AB56EE6F86A /* DashboardView.swift */; };
+		4BFB787E474B4A7A4C36F2C3 /* DashboardViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 83AF1748FF7C8E5E11E9CFE6 /* DashboardViewModel.swift */; };
+		014CE06B4EC5752505E6D2DC /* AddGadgetView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FE0D6090E45104A83BB59A00 /* AddGadgetView.swift */; };
+		0AE8559AFA11F396E26B6830 /* AddGadgetViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = C8655D6012915C580D1ED22E /* AddGadgetViewModel.swift */; };
+		D379B3277D50E0315F3CE117 /* EditGadgetView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A5D807110A8FFB0FE1B1263 /* EditGadgetView.swift */; };
+		9E8278FB482B96378EFB7270 /* EditGadgetViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB5040E310D3B48299ECE1B1 /* EditGadgetViewModel.swift */; };
+		E55584A4C3147D5893FACD36 /* GadgetDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CD392AE9F63EBB3A834BE00A /* GadgetDetailView.swift */; };
+		DB177EC5C3C923B881FF661E /* GadgetDetailViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8509B492ECCC4B3E2B02CB7E /* GadgetDetailViewModel.swift */; };
+		517364713D12A0D3D02E634A /* GadgetListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6077EF3A6F169CFD8DAA9D8C /* GadgetListView.swift */; };
+		ACEFE2C38BF7F6EF026C407F /* GadgetListViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA96C16978F41F77E069FA9A /* GadgetListViewModel.swift */; };
+		B939E1391813DD893D23DBE2 /* GadgetRowView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 992750B26B3E29E12625D8B2 /* GadgetRowView.swift */; };
+		62535C4968DCDDC4FA33CCEF /* SearchView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3358FA9A3EE99BE3DDB7CD27 /* SearchView.swift */; };
+		EB8105AB1A61DF7DD2CE99B3 /* SearchViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 75BD66C6FC994485820D014A /* SearchViewModel.swift */; };
+		E8D9D090B00F4639DEDAF7CD /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 638A1431E7101C5FBE7CF5E7 /* SettingsView.swift */; };
+		348F2F9E1A5685615F53583F /* WarrantyGadgetVaultApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 72D64E028BEECF31C4003FAB /* WarrantyGadgetVaultApp.swift */; };
+		D681A0B89281D069F94EBFBA /* GadgetServiceTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = D43CCEF877DFA3344AE32B16 /* GadgetServiceTests.swift */; };
+		5271BF0C1DBC3C47DE9EF6E0 /* ValidationHelperTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 23B47F5B26194D617456621A /* ValidationHelperTests.swift */; };
+		69417A24A2542CFAA8F8D7B6 /* WarrantyCalculationTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1FE8C8D47BA5C697CF69F0FF /* WarrantyCalculationTests.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		323C3B257A357C9ED069C500 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 46F86FAA6BBF9AC94A7E4595 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = E3435DDA2687639586BF0B70;
+			remoteInfo = WarrantyGadgetVault;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		18944289C82B13C365A8D726 /* WarrantyGadgetVault.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = WarrantyGadgetVault.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		CEA76A4D3F29AB5D4A88D602 /* WarrantyGadgetVaultTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = WarrantyGadgetVaultTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		CEF267F92B9DF5AD48FC52D2 /* AppConstants.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "AppConstants.swift"; sourceTree = "<group>"; };
+		4A05684815A86E95AD24C692 /* AppCoordinator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "AppCoordinator.swift"; sourceTree = "<group>"; };
+		DE181C3DCB42C7D5FC0A616B /* PersistenceController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "PersistenceController.swift"; sourceTree = "<group>"; };
+		F0E9A9E4DB999B71B7C9EDA3 /* SampleData.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "SampleData.swift"; sourceTree = "<group>"; };
+		012DED3F94498DFEA330FF4B /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "Info.plist"; sourceTree = "<group>"; };
+		DAF44D023A877CF0A311C35D /* Gadget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Gadget.swift"; sourceTree = "<group>"; };
+		EC49386264411C6E3E2D271F /* GadgetCategory.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "GadgetCategory.swift"; sourceTree = "<group>"; };
+		320E6AA534DC1D1CE415CDF9 /* ServiceRecord.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "ServiceRecord.swift"; sourceTree = "<group>"; };
+		384FF975BF15EA08DAA3030B /* User.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "User.swift"; sourceTree = "<group>"; };
+		F1F0315D6EBDA7BBECF800E5 /* WarrantyStatus.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "WarrantyStatus.swift"; sourceTree = "<group>"; };
+		EC8F560ECDE1B0F94C42DF13 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Assets.xcassets"; sourceTree = "<group>"; };
+		F85E73860F3B571774AA3AF5 /* AuthenticationService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "AuthenticationService.swift"; sourceTree = "<group>"; };
+		26DB167E540B3070E7D31904 /* BiometricService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "BiometricService.swift"; sourceTree = "<group>"; };
+		82C16974FB74DEB11742DC17 /* GadgetService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "GadgetService.swift"; sourceTree = "<group>"; };
+		7F3F5DE45FA3107A5CBC3A50 /* NotificationService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "NotificationService.swift"; sourceTree = "<group>"; };
+		553BF257CF40F6BB8E1E4FEA /* DateExtensions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "DateExtensions.swift"; sourceTree = "<group>"; };
+		9F9EC5DAB592889FCCCC7113 /* FormatHelper.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "FormatHelper.swift"; sourceTree = "<group>"; };
+		FE7DB97C36DE5B3751C55A9C /* ValidationHelper.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "ValidationHelper.swift"; sourceTree = "<group>"; };
+		844994452F468339709B9D42 /* BiometricLoginView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "BiometricLoginView.swift"; sourceTree = "<group>"; };
+		3474E8150B0691F7962661C6 /* LoginView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "LoginView.swift"; sourceTree = "<group>"; };
+		11BA348B22F865AD420B49DA /* LoginViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "LoginViewModel.swift"; sourceTree = "<group>"; };
+		08DBD87539723F3F94F09853 /* CustomTextField.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "CustomTextField.swift"; sourceTree = "<group>"; };
+		3657AAEC2CC8C2F7C9D5FBD3 /* EmptyStateView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "EmptyStateView.swift"; sourceTree = "<group>"; };
+		5D93864DAEE054B13C4AD27D /* PrimaryButton.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "PrimaryButton.swift"; sourceTree = "<group>"; };
+		60B09D4A7910689E6B78B4BD /* StatusBadge.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "StatusBadge.swift"; sourceTree = "<group>"; };
+		6389FA84E7518BE814BECAC4 /* RecentGadgetCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "RecentGadgetCard.swift"; sourceTree = "<group>"; };
+		6A37AE7A12774B473EC21D8F /* SummaryCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "SummaryCard.swift"; sourceTree = "<group>"; };
+		4E0544884E1B3AB56EE6F86A /* DashboardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "DashboardView.swift"; sourceTree = "<group>"; };
+		83AF1748FF7C8E5E11E9CFE6 /* DashboardViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "DashboardViewModel.swift"; sourceTree = "<group>"; };
+		FE0D6090E45104A83BB59A00 /* AddGadgetView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "AddGadgetView.swift"; sourceTree = "<group>"; };
+		C8655D6012915C580D1ED22E /* AddGadgetViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "AddGadgetViewModel.swift"; sourceTree = "<group>"; };
+		1A5D807110A8FFB0FE1B1263 /* EditGadgetView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "EditGadgetView.swift"; sourceTree = "<group>"; };
+		AB5040E310D3B48299ECE1B1 /* EditGadgetViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "EditGadgetViewModel.swift"; sourceTree = "<group>"; };
+		CD392AE9F63EBB3A834BE00A /* GadgetDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "GadgetDetailView.swift"; sourceTree = "<group>"; };
+		8509B492ECCC4B3E2B02CB7E /* GadgetDetailViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "GadgetDetailViewModel.swift"; sourceTree = "<group>"; };
+		6077EF3A6F169CFD8DAA9D8C /* GadgetListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "GadgetListView.swift"; sourceTree = "<group>"; };
+		FA96C16978F41F77E069FA9A /* GadgetListViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "GadgetListViewModel.swift"; sourceTree = "<group>"; };
+		992750B26B3E29E12625D8B2 /* GadgetRowView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "GadgetRowView.swift"; sourceTree = "<group>"; };
+		3358FA9A3EE99BE3DDB7CD27 /* SearchView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "SearchView.swift"; sourceTree = "<group>"; };
+		75BD66C6FC994485820D014A /* SearchViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "SearchViewModel.swift"; sourceTree = "<group>"; };
+		638A1431E7101C5FBE7CF5E7 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "SettingsView.swift"; sourceTree = "<group>"; };
+		72D64E028BEECF31C4003FAB /* WarrantyGadgetVaultApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "WarrantyGadgetVaultApp.swift"; sourceTree = "<group>"; };
+		D43CCEF877DFA3344AE32B16 /* GadgetServiceTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "GadgetServiceTests.swift"; sourceTree = "<group>"; };
+		23B47F5B26194D617456621A /* ValidationHelperTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "ValidationHelperTests.swift"; sourceTree = "<group>"; };
+		1FE8C8D47BA5C697CF69F0FF /* WarrantyCalculationTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "WarrantyCalculationTests.swift"; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		6EFAB1ECC0D092E20FE51FCD /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		54AB89D79F92BD2966E41BD8 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		2F3A6B1E78F896718625FF06 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				18944289C82B13C365A8D726 /* WarrantyGadgetVault.app */,
+				CEA76A4D3F29AB5D4A88D602 /* WarrantyGadgetVaultTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		01B26EBC72D048F001004C87 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				CEF267F92B9DF5AD48FC52D2 /* AppConstants.swift */,
+				4A05684815A86E95AD24C692 /* AppCoordinator.swift */,
+			);
+			path = "App";
+			sourceTree = "<group>";
+		};
+		823D1320188BBDE0060042F4 /* Data */ = {
+			isa = PBXGroup;
+			children = (
+				DE181C3DCB42C7D5FC0A616B /* PersistenceController.swift */,
+				F0E9A9E4DB999B71B7C9EDA3 /* SampleData.swift */,
+			);
+			path = "Data";
+			sourceTree = "<group>";
+		};
+		BCA066DAB0BA5327067A7530 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				DAF44D023A877CF0A311C35D /* Gadget.swift */,
+				EC49386264411C6E3E2D271F /* GadgetCategory.swift */,
+				320E6AA534DC1D1CE415CDF9 /* ServiceRecord.swift */,
+				384FF975BF15EA08DAA3030B /* User.swift */,
+				F1F0315D6EBDA7BBECF800E5 /* WarrantyStatus.swift */,
+			);
+			path = "Models";
+			sourceTree = "<group>";
+		};
+		207343D79BE502BD0F9821FD /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				EC8F560ECDE1B0F94C42DF13 /* Assets.xcassets */,
+			);
+			path = "Resources";
+			sourceTree = "<group>";
+		};
+		D4B3711CAC6F20182AF50705 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				F85E73860F3B571774AA3AF5 /* AuthenticationService.swift */,
+				26DB167E540B3070E7D31904 /* BiometricService.swift */,
+				82C16974FB74DEB11742DC17 /* GadgetService.swift */,
+				7F3F5DE45FA3107A5CBC3A50 /* NotificationService.swift */,
+			);
+			path = "Services";
+			sourceTree = "<group>";
+		};
+		2254AF533041AB23E0F96F78 /* Utilities */ = {
+			isa = PBXGroup;
+			children = (
+				553BF257CF40F6BB8E1E4FEA /* DateExtensions.swift */,
+				9F9EC5DAB592889FCCCC7113 /* FormatHelper.swift */,
+				FE7DB97C36DE5B3751C55A9C /* ValidationHelper.swift */,
+			);
+			path = "Utilities";
+			sourceTree = "<group>";
+		};
+		8B0101D0A53E4D3C02C67DF2 /* Authentication */ = {
+			isa = PBXGroup;
+			children = (
+				844994452F468339709B9D42 /* BiometricLoginView.swift */,
+				3474E8150B0691F7962661C6 /* LoginView.swift */,
+				11BA348B22F865AD420B49DA /* LoginViewModel.swift */,
+			);
+			path = "Authentication";
+			sourceTree = "<group>";
+		};
+		5E78E9AA47335B8AE47ACE7C /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				08DBD87539723F3F94F09853 /* CustomTextField.swift */,
+				3657AAEC2CC8C2F7C9D5FBD3 /* EmptyStateView.swift */,
+				5D93864DAEE054B13C4AD27D /* PrimaryButton.swift */,
+				60B09D4A7910689E6B78B4BD /* StatusBadge.swift */,
+			);
+			path = "Components";
+			sourceTree = "<group>";
+		};
+		451E154A35E4E67BDAEC217A /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				6389FA84E7518BE814BECAC4 /* RecentGadgetCard.swift */,
+				6A37AE7A12774B473EC21D8F /* SummaryCard.swift */,
+			);
+			path = "Components";
+			sourceTree = "<group>";
+		};
+		188152ED3F27584B6C0825DF /* Dashboard */ = {
+			isa = PBXGroup;
+			children = (
+				451E154A35E4E67BDAEC217A /* Components */,
+				4E0544884E1B3AB56EE6F86A /* DashboardView.swift */,
+				83AF1748FF7C8E5E11E9CFE6 /* DashboardViewModel.swift */,
+			);
+			path = "Dashboard";
+			sourceTree = "<group>";
+		};
+		7F05CC72670E723D4AE75D8D /* Gadgets */ = {
+			isa = PBXGroup;
+			children = (
+				FE0D6090E45104A83BB59A00 /* AddGadgetView.swift */,
+				C8655D6012915C580D1ED22E /* AddGadgetViewModel.swift */,
+				1A5D807110A8FFB0FE1B1263 /* EditGadgetView.swift */,
+				AB5040E310D3B48299ECE1B1 /* EditGadgetViewModel.swift */,
+				CD392AE9F63EBB3A834BE00A /* GadgetDetailView.swift */,
+				8509B492ECCC4B3E2B02CB7E /* GadgetDetailViewModel.swift */,
+				6077EF3A6F169CFD8DAA9D8C /* GadgetListView.swift */,
+				FA96C16978F41F77E069FA9A /* GadgetListViewModel.swift */,
+				992750B26B3E29E12625D8B2 /* GadgetRowView.swift */,
+			);
+			path = "Gadgets";
+			sourceTree = "<group>";
+		};
+		2E8442738241D0D33722330F /* Search */ = {
+			isa = PBXGroup;
+			children = (
+				3358FA9A3EE99BE3DDB7CD27 /* SearchView.swift */,
+				75BD66C6FC994485820D014A /* SearchViewModel.swift */,
+			);
+			path = "Search";
+			sourceTree = "<group>";
+		};
+		65516142B6733BE474FCF89F /* Settings */ = {
+			isa = PBXGroup;
+			children = (
+				638A1431E7101C5FBE7CF5E7 /* SettingsView.swift */,
+			);
+			path = "Settings";
+			sourceTree = "<group>";
+		};
+		35BDBD0F4C14F702C0F85FD4 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				8B0101D0A53E4D3C02C67DF2 /* Authentication */,
+				5E78E9AA47335B8AE47ACE7C /* Components */,
+				188152ED3F27584B6C0825DF /* Dashboard */,
+				7F05CC72670E723D4AE75D8D /* Gadgets */,
+				2E8442738241D0D33722330F /* Search */,
+				65516142B6733BE474FCF89F /* Settings */,
+			);
+			path = "Views";
+			sourceTree = "<group>";
+		};
+		CC24743CF7CB02F2727575D0 /* WarrantyGadgetVault */ = {
+			isa = PBXGroup;
+			children = (
+				01B26EBC72D048F001004C87 /* App */,
+				823D1320188BBDE0060042F4 /* Data */,
+				BCA066DAB0BA5327067A7530 /* Models */,
+				207343D79BE502BD0F9821FD /* Resources */,
+				D4B3711CAC6F20182AF50705 /* Services */,
+				2254AF533041AB23E0F96F78 /* Utilities */,
+				35BDBD0F4C14F702C0F85FD4 /* Views */,
+				012DED3F94498DFEA330FF4B /* Info.plist */,
+				72D64E028BEECF31C4003FAB /* WarrantyGadgetVaultApp.swift */,
+			);
+			path = "WarrantyGadgetVault";
+			sourceTree = "<group>";
+		};
+		25DB9F3667B8F2B95AA7BE42 /* WarrantyGadgetVaultTests */ = {
+			isa = PBXGroup;
+			children = (
+				D43CCEF877DFA3344AE32B16 /* GadgetServiceTests.swift */,
+				23B47F5B26194D617456621A /* ValidationHelperTests.swift */,
+				1FE8C8D47BA5C697CF69F0FF /* WarrantyCalculationTests.swift */,
+			);
+			path = "WarrantyGadgetVaultTests";
+			sourceTree = "<group>";
+		};
+		C0BBDBA55F537E5732C99053 = {
+			isa = PBXGroup;
+			children = (
+				CC24743CF7CB02F2727575D0 /* WarrantyGadgetVault */,
+				25DB9F3667B8F2B95AA7BE42 /* WarrantyGadgetVaultTests */,
+				2F3A6B1E78F896718625FF06 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		E3435DDA2687639586BF0B70 /* WarrantyGadgetVault */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 5505F9AF814A7F0992DE2402 /* Build configuration list for PBXNativeTarget "WarrantyGadgetVault" */;
+			buildPhases = (
+				4821909E9BF9E73E471FEA84 /* Sources */,
+				6EFAB1ECC0D092E20FE51FCD /* Frameworks */,
+				F667297ED3AB90EAC07798D4 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = WarrantyGadgetVault;
+			productName = WarrantyGadgetVault;
+			productReference = 18944289C82B13C365A8D726 /* WarrantyGadgetVault.app */;
+			productType = "com.apple.product-type.application";
+		};
+		5DED2D04DB49D4091162647E /* WarrantyGadgetVaultTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = E5A230C5C352779E4F6499D2 /* Build configuration list for PBXNativeTarget "WarrantyGadgetVaultTests" */;
+			buildPhases = (
+				BDA9E329ACCE0E746140CA84 /* Sources */,
+				54AB89D79F92BD2966E41BD8 /* Frameworks */,
+				25B7C02526925672442B0E39 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				E8BF4688BD4574F0C84CED50 /* PBXTargetDependency */,
+			);
+			name = WarrantyGadgetVaultTests;
+			productName = WarrantyGadgetVaultTests;
+			productReference = CEA76A4D3F29AB5D4A88D602 /* WarrantyGadgetVaultTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		46F86FAA6BBF9AC94A7E4595 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					E3435DDA2687639586BF0B70 = {
+						CreatedOnToolsVersion = 16.0;
+					};
+					5DED2D04DB49D4091162647E = {
+						CreatedOnToolsVersion = 16.0;
+						TestTargetID = E3435DDA2687639586BF0B70;
+					};
+				};
+			};
+			buildConfigurationList = 7EF2517A8FE63F4681EC5EEA /* Build configuration list for PBXProject "WarrantyGadgetVault" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = C0BBDBA55F537E5732C99053;
+			productRefGroup = 2F3A6B1E78F896718625FF06 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				E3435DDA2687639586BF0B70 /* WarrantyGadgetVault */,
+				5DED2D04DB49D4091162647E /* WarrantyGadgetVaultTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		F667297ED3AB90EAC07798D4 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				742490311DECB4C6BEA8B6E5 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		25B7C02526925672442B0E39 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		4821909E9BF9E73E471FEA84 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				02DA4377B59234FE7FE82922 /* AppConstants.swift in Sources */,
+				84F1C9C1911AEA86328A463B /* AppCoordinator.swift in Sources */,
+				879D28773F1DD538EA76DDE5 /* PersistenceController.swift in Sources */,
+				2F9193B5CBB46F54FE188521 /* SampleData.swift in Sources */,
+				F85A151AA67F3B47685AA323 /* Gadget.swift in Sources */,
+				24654AC43D49B9D9EE50CBB1 /* GadgetCategory.swift in Sources */,
+				A54A317FA07DFCC10E656BB5 /* ServiceRecord.swift in Sources */,
+				B94A7CC1D5834C4DC1BA5EA8 /* User.swift in Sources */,
+				E1C376B0881B7A623D2435BF /* WarrantyStatus.swift in Sources */,
+				A830FF28B1257889462F7F84 /* AuthenticationService.swift in Sources */,
+				4374DC4C75CE00EE5533F5B4 /* BiometricService.swift in Sources */,
+				339E0AF7F433E03F83C6723C /* GadgetService.swift in Sources */,
+				B8BD186B6EF22FA9D67C4AA0 /* NotificationService.swift in Sources */,
+				9EBA826F90EBC98A86E44306 /* DateExtensions.swift in Sources */,
+				35FF7E90A4F414CD0B3E8E91 /* FormatHelper.swift in Sources */,
+				C08E67E8F271354D6220AB00 /* ValidationHelper.swift in Sources */,
+				336E10981E8FCCA7E4A4029E /* BiometricLoginView.swift in Sources */,
+				AE0611F9E3AB9AF31FA89022 /* LoginView.swift in Sources */,
+				FDFF7FA39C2EF5EA4F95EE03 /* LoginViewModel.swift in Sources */,
+				01C48A6D44792BD1B03C68EF /* CustomTextField.swift in Sources */,
+				04EA8AE156D6FA0F07A83DAC /* EmptyStateView.swift in Sources */,
+				5FE7866A3BD6684EB04630B5 /* PrimaryButton.swift in Sources */,
+				2DD9758D4D5E8F59C7FA8258 /* StatusBadge.swift in Sources */,
+				2F69AD0E5626219A8DEC9558 /* RecentGadgetCard.swift in Sources */,
+				006A0CE05E0095855291F6A4 /* SummaryCard.swift in Sources */,
+				2DBAD7D0EA3F4DC41E621A67 /* DashboardView.swift in Sources */,
+				4BFB787E474B4A7A4C36F2C3 /* DashboardViewModel.swift in Sources */,
+				014CE06B4EC5752505E6D2DC /* AddGadgetView.swift in Sources */,
+				0AE8559AFA11F396E26B6830 /* AddGadgetViewModel.swift in Sources */,
+				D379B3277D50E0315F3CE117 /* EditGadgetView.swift in Sources */,
+				9E8278FB482B96378EFB7270 /* EditGadgetViewModel.swift in Sources */,
+				E55584A4C3147D5893FACD36 /* GadgetDetailView.swift in Sources */,
+				DB177EC5C3C923B881FF661E /* GadgetDetailViewModel.swift in Sources */,
+				517364713D12A0D3D02E634A /* GadgetListView.swift in Sources */,
+				ACEFE2C38BF7F6EF026C407F /* GadgetListViewModel.swift in Sources */,
+				B939E1391813DD893D23DBE2 /* GadgetRowView.swift in Sources */,
+				62535C4968DCDDC4FA33CCEF /* SearchView.swift in Sources */,
+				EB8105AB1A61DF7DD2CE99B3 /* SearchViewModel.swift in Sources */,
+				E8D9D090B00F4639DEDAF7CD /* SettingsView.swift in Sources */,
+				348F2F9E1A5685615F53583F /* WarrantyGadgetVaultApp.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		BDA9E329ACCE0E746140CA84 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D681A0B89281D069F94EBFBA /* GadgetServiceTests.swift in Sources */,
+				5271BF0C1DBC3C47DE9EF6E0 /* ValidationHelperTests.swift in Sources */,
+				69417A24A2542CFAA8F8D7B6 /* WarrantyCalculationTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		E8BF4688BD4574F0C84CED50 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = E3435DDA2687639586BF0B70 /* WarrantyGadgetVault */;
+			targetProxy = 323C3B257A357C9ED069C500 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		969595A508627F35A110362C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+		4C95F91A6D5CD87BB5DB8FDD /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_VERSION = 6.0;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		C0DD1C3E4BFC124D878FE440 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = WarrantyGadgetVault/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.warrantyvault.WarrantyGadgetVault;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		699FCDBED06EC64C8A6B513F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = WarrantyGadgetVault/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.warrantyvault.WarrantyGadgetVault;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		B1F05F06510EE3683971BC0B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.warrantyvault.WarrantyGadgetVaultTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/WarrantyGadgetVault.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/WarrantyGadgetVault";
+			};
+			name = Debug;
+		};
+		D7748B0D11C986601399B73D /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.warrantyvault.WarrantyGadgetVaultTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/WarrantyGadgetVault.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/WarrantyGadgetVault";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		7EF2517A8FE63F4681EC5EEA /* Build configuration list for PBXProject "WarrantyGadgetVault" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				969595A508627F35A110362C /* Debug */,
+				4C95F91A6D5CD87BB5DB8FDD /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		5505F9AF814A7F0992DE2402 /* Build configuration list for PBXNativeTarget "WarrantyGadgetVault" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C0DD1C3E4BFC124D878FE440 /* Debug */,
+				699FCDBED06EC64C8A6B513F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		E5A230C5C352779E4F6499D2 /* Build configuration list for PBXNativeTarget "WarrantyGadgetVaultTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B1F05F06510EE3683971BC0B /* Debug */,
+				D7748B0D11C986601399B73D /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 46F86FAA6BBF9AC94A7E4595 /* Project object */;
+}
